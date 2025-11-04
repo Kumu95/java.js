@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Digital Clock</title>
+</head>
+
+<body>
+    <h2>Digital Clock</h2>
+    <h1 id="clock"></h1>
+    <h1 id="date"></h1>
+
+    <script>
+        function showTime() {
+            let time = new Date();
+            document.getElementById("clock").innerText = time.toLocaleTimeString();
+            document.getElementById("date").innerText = time.toLocaleDateString();
+        }
+
+        setInterval(showTime, 1000);
+    </script>
+</body>
+
+</html>

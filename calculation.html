@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculation</title>
+</head>
+<style>
+    input {
+        padding: 10px 20px;
+    }
+    
+    button {
+        padding: 10px 20px;
+        font-size: 20px;
+    }
+</style>
+
+<body>
+    <h1>calculator:</h1>
+
+    <input id="num1" type="number" placeholder="type a number">
+    <input id="num2" type="number" placeholder="type a number">
+
+    <button onclick="add()">+</button>
+    <button onclick="subtract()">-</button>
+    <button onclick="multiple()">*</button>
+    <button onclick="divition()">/</button>
+    <button onclick="modulaus()">%</button>
+
+
+    <h3>Result: <span id="result"></span></h3>
+    <script>
+        function add() {
+            let a = Number(document.querySelector("#num1").value)
+            let b = Number(document.querySelector("#num2").value)
+            document.querySelector("#result").innerText = a + b;
+
+        }
+
+
+        function subtract() {
+            let a = Number(document.querySelector("#num1").value)
+            let b = Number(document.querySelector("#num2").value)
+            document.querySelector("#result").innerText = a - b;
+        }
+
+        function multiple() {
+            let a = Number(document.querySelector("#num1").value)
+            let b = Number(document.querySelector("#num2").value)
+            document.querySelector("#result").innerText = a * b;
+        }
+
+        function divition() {
+            let a = Number(document.querySelector("#num1").value)
+            let b = Number(document.querySelector("#num2").value)
+            document.querySelector("#result").innerText = a / b;
+        }
+
+
+        function modulaus() {
+            let a = Number(document.querySelector("#num1").value)
+            let b = Number(document.querySelector("#num2").value)
+            document.querySelector("#result").innerText = a % b;
+        }
+    </script>
+</body>
+
+</html>

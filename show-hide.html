@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Show/hide pass</title>
+</head>
+
+<body>
+    <h1>PassWord-:</h1>
+    password:
+    <input id="text" type="password" placeholder="Type Digits Here">
+    <button onclick="btn()">Touch me Jaan</button>
+    <script>
+        function btn() {
+
+            let input = document.querySelector("#text")
+            let btn = document.querySelector("button")
+
+            if (input.value == "") {
+                alert("Fill up the box")
+                return
+            }
+
+            if (input.type == "password") {
+                input.type = "text"
+                btn.innerText = "Hide pass"
+            } else {
+                input.type = "password"
+                btn.innerText = "show pass"
+            }
+        }
+    </script>
+</body>
+
+
+</html>

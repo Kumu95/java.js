@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO DO ITEM</title>
+</head>
+
+<body>
+    <h1>TO DO LIST</h1>
+    <input id="inputText" type=" text " placeholder="Type Here">
+    <button onclick="buttonF()">SEARCH</button>
+    <ul></ul>
+    <script>
+        function buttonF() {
+            let input = document.querySelector("#inputText")
+            let task = input.value;
+
+            if (task === "") {
+                alert("Type somethings")
+                return;
+            }
+
+            let li = document.createElement("li")
+            li.textContent = task;
+            document.querySelector("ul").appendChild(li)
+            input.value = "";
+        }
+    </script>
+</body>
+
+</html>
